@@ -6,17 +6,17 @@ Uygulama, mobil geliştirme temellerini öğrenmek ve modern UI prensiplerini uy
 
 ---
 
-## 🚀 Özellikler
+##  Özellikler
 
-- 🌗 **Tema Değiştirme (Light / Dark Mode)**
-- 🖼️ **Yuvarlak Profil Fotoğrafı (Floating Effect)**
-- ❤️ **Beğen Butonu**
-- 🧑‍💼 **İsim & Rol Bilgisi**
-- 📝 **Kullanıcı Bio Açıklaması**
-- 📍 💼 ✉️ **İkonlu Bilgi Satırları (Konum, İş, Mail)**
-- 🎨 **Özel Font (Montserrat) Entegrasyonu**
-- 📦 **Temiz ve modüler dosya yapısı**
-- 📱 **Mobil uyumlu ve modern tasarım**
+-  **Tema Değiştirme (Light / Dark Mode)**
+-  **Yuvarlak Profil Fotoğrafı (Floating Effect)**
+-  **Beğen Butonu**
+-  **İsim & Rol Bilgisi**
+-  **Kullanıcı Bio Açıklaması**
+-  **İkonlu Bilgi Satırları (Konum, İş, Mail)**
+-  **Özel Font (Montserrat) Entegrasyonu**
+-  **Temiz ve modüler dosya yapısı**
+-  **Mobil uyumlu ve modern tasarım**
 
 ---
 
